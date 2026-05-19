@@ -1,0 +1,7 @@
+print("i wake up at 7 AM")
+print("i eat breakfast at 7:30 AM")
+print("i go to school at 8:30 AM")
+print("i come home at 3 PM")
+print("total study hours in a week:",2*7)
+print("i eat dinner at 7 PM")
+print("i sleep at 9 PM")
